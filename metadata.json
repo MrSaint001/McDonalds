@@ -1,0 +1,5 @@
+{
+  "name": "GoldenBites",
+  "description": "A modern fast-food ordering platform inspired by McDonald's, featuring online ordering, restaurant locator, and AI-powered video generation for custom meals.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
